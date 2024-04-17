@@ -7,14 +7,13 @@
 
 
 ## Table of Contents
-- [Motivation](https://github.com/CarsonSun2207/RTEP-Project/blob/main/README.md#motivation)
-- [Hardware Requirements](https://github.com/CarsonSun2207/RTEP-Project/tree/Test#hardware-requirements)
-- [Software Development](https://github.com/CarsonSun2207/RTEP-Project/tree/Test?tab=readme-ov-file#software-development)
-- [Unit Test](https://github.com/CarsonSun2207/RTEP-Project/tree/Test?tab=readme-ov-file#unit-test)
-- [Installation](https://github.com/CarsonSun2207/RTEP-Project/tree/Test?tab=readme-ov-file#prerequisites)
-
-- [Social Media](https://github.com/CarsonSun2207/RTEP-Project/tree/Test?tab=readme-ov-file#social-media)
-- [Contact us](https://github.com/CarsonSun2207/RTEP-Project/tree/main?tab=readme-ov-file#contact-us)
+- [Motivation](https://github.com/CarsonSun2207/Travas_Pro/wiki#motivation)
+- [Hardware Requirements](https://github.com/CarsonSun2207/Travas_Pro/wiki#hardware-requirements)
+- [Software Development](https://github.com/CarsonSun2207/Travas_Pro/wiki#software-development)
+- [Unit Test](https://github.com/CarsonSun2207/Travas_Pro/wiki#unit-test)
+- [Installation](https://github.com/CarsonSun2207/Travas_Pro/wiki#installation)
+- [Social Media](https://github.com/CarsonSun2207/Travas_Pro/wiki#social-media)
+- [Contact us](https://github.com/CarsonSun2207/Travas_Pro/wiki#contact-us)
 
 
 ## Motivation      
